@@ -1,6 +1,6 @@
 To get the temperatures from your system, you have to configure the rainmeter skin to get the correct sensors/data from SpeedFan.
 
-The only requirement here is that you have SpeedFan (http://www.almico.com/speedfan.php) installed and running in the background.
+The only requirement here is that you have **SpeedFan (http://www.almico.com/speedfan.php)** **installed** and **running** in the background.
 
 ***
 
