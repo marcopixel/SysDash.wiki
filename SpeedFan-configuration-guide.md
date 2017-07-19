@@ -33,7 +33,7 @@ After you got your index number for the CPU and GPU, we can go to the next step.
 
 ***
 
-###  2.&nbsp;&nbsp; Change the index number in Rainmeter
+###  3.&nbsp;&nbsp; Change the index number in Rainmeter
 
 Now go back to your desktop and open the settings skin by right-clicking on the SysDash skin and then pressing on Open Settings.
 
@@ -46,3 +46,7 @@ Click on the **dark-grey field** next to the index number you wanna change and a
 ![Settings skin input fields](https://i.imgur.com/qAg8gb7.png)
 
 After you pressed **Enter**, it should automatically update and the new temperatures should be shown on the skin.
+
+***
+
+###  4.&nbsp;&nbsp; You're done! Congratulations!
