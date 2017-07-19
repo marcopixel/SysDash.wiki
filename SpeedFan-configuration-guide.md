@@ -1,0 +1,1 @@
+To get the temperatures from your system, you first have to configure the rainmeter skin to get the wanted sensors from SpeedFan.
