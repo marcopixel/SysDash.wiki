@@ -8,7 +8,7 @@ The only requirement here is that you have SpeedFan (http://www.almico.com/speed
 
 After that, the main window of SpeedFan should appear and in there you need to open the settings window. Click on configure on the right side to open it.
 
-![Picture of tray icon](https://i.imgur.com/NAznAJD.png)
+![Picture of tray icon](https://i.imgur.com/htE5aeo.png)
 
 ***
 
