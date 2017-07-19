@@ -50,3 +50,7 @@ After you pressed **Enter**, it should automatically update and the new temperat
 ***
 
 ###  4.&nbsp;&nbsp; You're done! Congratulations!
+
+After you're done, you could also change the **temperature unit** to Fahrenheit or configure **SpeedFan to auto-start on Startup**.
+
+For that, i would recommend watching this **[tutorial by Ectropy Arts](https://www.youtube.com/watch?v=3krml2Hm8Sk)** which i've used myself!
