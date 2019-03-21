@@ -65,6 +65,11 @@ Those values correspond to the fields in the settings skin and they need to be f
 You can enter those values by **clicking** on the **dark-grey field** you want to change and it should pop-up a text field where you can enter the value. After entering the value, press **ENTER** to confirm it.
 
 If you entered all values correctly, it should **update the skin automatically** and you should have the temperature and device name showing.
+
+**INFO:**
+
+For some processors **(e.g Ryzen & Threadripper)** you need to set an offset since the sensor outputs the incorrect value.
+You can find the offset values for Ryzen/Threadripper here: https://www.guru3d.com/articles-pages/amd-ryzen-7-2700x-review,7.html
 ***
 
 ###  4.&nbsp;&nbsp; You're done! Congratulations!
