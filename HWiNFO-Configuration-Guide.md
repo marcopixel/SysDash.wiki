@@ -35,7 +35,7 @@ Now go back to your desktop and open the settings skin by **right-clicking** on 
 
 ![Example of opening settings skin](https://i.imgur.com/HiAhZpi.png)
 
-A settings skin should appear on the desktop and then click on **System temperatures** on the left and a new window should appear.
+A settings skin should appear on the desktop and then click on **HWiNFO** on the left and a new window should appear.
 
 Then you want to click on **HWiNFO Shared Memory Viewer** which will open a new program like this:
 
