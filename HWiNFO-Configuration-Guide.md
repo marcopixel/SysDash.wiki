@@ -1,5 +1,5 @@
 
-To get the temperatures from your system, you have to configure the Rainmeter skin to get the correct sensors/data from **HWiNFO**.
+To get the temperatures & GPU usage from your system, you have to configure the Rainmeter skin to get the correct sensors/data from **HWiNFO**.
 
 [HWiNFO](https://www.hwinfo.com/) is a very robust and extensive system monitoring application for Windows, which is pretty lightweight and thus perfectly suited for monitoring your temperature.
 
@@ -44,6 +44,8 @@ Then you want to click on **HWiNFO Shared Memory Viewer** which will open a new 
 In here you can find all sensors/values HWiNFO can read and output to Rainmeter, but for this skin we'll use only the values from the **Temperature** type. 
 
 Now you only have to search for the correct entry for the temperature, which is often called **CPU Package** for the processor and **GPU Temperature/GPU Thermal Diode** for the graphics card. When you found the correct entry in the list, click on the entry and it will fill out some data in the grey boxes down below.
+
+For the GPU Usage, you need to search for the **GPU D3D Usage** as this is the correct value reported by Windows and the graphics driver.
 
 **INFO:** Some processors with integrated graphic chips might not show the GPU as an seperate entry. In that case just ignore the GPU values and remove the GPU skin from your desktop.
 
